@@ -1,0 +1,22 @@
+
+[
+    {
+      "id": 1,
+      "name": "jokowi",
+      "major": "kehutanan",
+      "semester": 5
+    },
+    {
+      "id": 2,
+      "name": "gibran",
+      "major": "marketing",
+      "semester": 4
+    },
+    {
+      "id": 3,
+      "name": "bahlil",
+      "major": "manajemen",
+      "semester": 6
+    }
+  ]
+  
